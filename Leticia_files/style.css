@@ -1,0 +1,31 @@
+*{
+    margin: 0%;
+}
+
+.inicio{
+    height: 95px;
+    background-color: white;
+    display: flex;
+    margin-left: 8%;
+    margin-top: 15px;
+}
+
+
+.corpo{
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+}
+
+.login{
+    width: 500px;
+    height: 550px;
+    background-color: rgb(145, 7, 7);
+}
+
+.inicio img{
+    width: 80px;
+    height: 80px;
+}
